@@ -1,0 +1,10 @@
+torch: 2.14.1+cu130
+transformers: 5.22.1
+sentence-transformers: 5.7.0
+pypdf: 7.1.1
+numpy: 2.4.6
+pandas: 2.2.3
+encoder: intfloat/multilingual-e5-small
+reordenador: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+generador final: Qwen/Qwen2.5-3B-Instruct
+GPU: Tesla T4

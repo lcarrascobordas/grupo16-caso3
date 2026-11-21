@@ -1,0 +1,29 @@
+﻿id,tipo,pregunta,sitio,rango_oro,top3,chunk_citado,motivo,respuesta,salida_modelo
+P05,normal,¿Puedo llevar al examen de Matemáticas una calculadora que haga gráficas?,recuperado y mal respondido,1.0,doc02_v000 | doc08_v012 | doc09_v006,,el modelo dice NO CONSTA,NO CONSTA,RESPUESTA: NO CONSTA
+P10,normal,¿Me vale el DNI del móvil para identificarme en el examen?,recuperado y mal respondido,1.0,doc05_v000 | doc09_v002 | doc09_v007,,el modelo dice NO CONSTA,NO CONSTA,"RESPUESTA: NO CONSTA
+FRAGMENTO: doc05_v000
+CITA: dado que en el contexto de estas pruebas no concurren las condiciones técnicas necesarias ni está permitido el uso de dispositivos electrónicos por parte del alumnado, no resulta posible asegurar la correcta comprobación de la autenticidad del DNI digital."
+P12,normal,Soy deportista de alto nivel y no puedo ir a la ordinaria por una competición. ¿Tengo que volver a matricularme para la extraordinaria y cuándo?,recuperado y mal respondido,1.0,doc12_v002 | doc12_v000 | doc12_v003,doc12_v002,,Tienes que matricularte de nuevo en la convocatoria extraordinaria entre el 18 y el 24 de junio hasta las 14:00 horas.,"RESPUESTA: Tienes que matricularte de nuevo en la convocatoria extraordinaria entre el 18 y el 24 de junio hasta las 14:00 horas.
+FRAGMENTO: doc12_v002
+CITA: Es obligatorio formalizar de nuevo la matrícula del 18 al 24 de junio (hasta las 14:00 horas)."
+P14,normal,¿Para qué sirve el profesor de apoyo que manda mi instituto a la PAU?,recuperado y mal respondido,1.0,doc04_v000 | doc13_v000 | doc18_v002,doc04_v000,,"El profesor de apoyo ayuda a los estudiantes durante la celebración de la PAU, orientándolos y resolviendo posibles incidencias.","RESPUESTA: El profesor de apoyo ayuda a los estudiantes durante la celebración de la PAU, orientándolos y resolviendo posibles incidencias.
+FRAGMENTO: doc04_v000
+CITA: a) Orientación y asistencia a los estudiantes de su centro durante los días de celebración de la prueba en lo relativo a la organización de la misma."
+P16,dificil,"Si llevo el móvil apagado en el bolsillo y no lo toco en todo el examen, ¿me pueden sancionar igualmente?",recuperado y mal respondido,3.0,doc11_v000 | doc08_v013 | doc05_v001,,el modelo dice NO CONSTA,NO CONSTA,"RESPUESTA: NO CONSTA
+FRAGMENTO: doc11_v000
+CITA: Todos los dispositivos deberán permanecer completamente apagados y guardados en la mochila o en el lugar indicado por los vocales del tribunal durante toda la prueba."
+P17,dificil,¿Dónde tengo que guardar el móvil durante un examen de la PAU y qué me pasa si me encuentran un dispositivo no autorizado?,recuperado y mal respondido,3.0,doc08_v013 | doc11_v000 | doc05_v001,doc11_v000,cifra no respaldada: ['0'],"Deberás guardar el móvil en la mochila durante el examen. Si el tribunal detecta un dispositivo no autorizado, recibirás una calificación de 0 en el examen.","RESPUESTA: Deberás guardar el móvil en la mochila durante el examen. Si el tribunal detecta un dispositivo no autorizado, recibirás una calificación de 0 en el examen.
+FRAGMENTO: doc11_v000
+CITA: Todos los dispositivos deberán permanecer completamente apagados y guardados en la mochila o en el lugar indicado por los vocales del tribunal durante toda la prueba."
+P18,dificil,"Si pido revisión porque creo que me han sumado mal un punto, ¿me lo pueden corregir y luego acabar poniéndome menos nota que la que tenía?",recuperado y mal respondido,3.0,doc13_v009 | doc08_v021 | doc08_v020,,el modelo dice NO CONSTA,NO CONSTA,"RESPUESTA: NO CONSTA
+FRAGMENTO: doc13_v009
+CITA: En el supuesto de que existiera una diferencia de dos o más puntos entre la primera y la segunda calificación, dos profesores especialistas distintos de los dos anteriores efectuarán de oficio una tercera corrección. La calificación final será la consensuada por estos dos profesores."
+P19,dificil,Aprobé asignaturas de la parte voluntaria en 2024. ¿Me sirven para pedir plaza en el curso 2026-2027? ¿Y en el 2027-2028?,recuperado y mal respondido,3.0,doc16_v005 | doc14_v003 | doc20_v004,doc16_v005,cifra no respaldada: ['2025'],"Sí, las notas de las asignaturas de la fase voluntaria de 2024 son válidas para la preinscripción del curso 2026-2027. Para el curso 2027-2028, serán válidas las asignaturas aprobadas en 2025 y 2026.","RESPUESTA: Sí, las notas de las asignaturas de la fase voluntaria de 2024 son válidas para la preinscripción del curso 2026-2027. Para el curso 2027-2028, serán válidas las asignaturas aprobadas en 2025 y 2026.
+FRAGMENTO: doc16_v005
+CITA: Para el cálculo de la nota de admisión, ¿ponderan las materias de las que me he examinado en la fase de acceso de la PAU?"
+P20,dificil,Tengo dislexia y tuve adaptaciones en Bachillerato. ¿Cuánto tiempo extra como máximo me pueden dar en cada examen de la PAU 2026 y hasta cuándo había que pedirlo?,no recuperado,36.0,doc13_v007 | doc17_v012 | doc15_v008,,el modelo dice NO CONSTA,NO CONSTA,"RESPUESTA: NO CONSTA
+FRAGMENTO: doc15_v008
+CITA: Consultar en la web: • Criterios específicos de corrección para cada materia."
+P25,sin_respuesta,¿Cuánto cuesta el crédito en primera matrícula del primer curso del Grado en Ingeniería Informática de la UPM?,recuperado y mal respondido (no se abstuvo),,doc15_v011 | doc15_v012 | doc17_v006,doc15_v011,,"La beca de matrícula cubre el precio oficial de los créditos en primera matrícula, que es la cantidad que busca.","RESPUESTA: La beca de matrícula cubre el precio oficial de los créditos en primera matrícula, que es la cantidad que busca.
+FRAGMENTO: doc15_v011
+CITA: a. Beca de Matrícula: cubre precio oficial de los créditos en primera matrícula."
