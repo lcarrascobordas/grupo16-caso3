@@ -1,4 +1,4 @@
-# Nota en Claro · Asistente RAG sobre la PAU de Madrid (grupo 16, Caso III)
+# Nota en Claro - Asistente RAG sobre la PAU de Madrid (grupo 16, Caso III)
 
 Asistente que responde preguntas de estudiantes sobre la PAU de Madrid a partir de 20 documentos públicos (BOE, BOCM, Comunidad de Madrid y universidades madrileñas). Cuando responde, lo hace siempre con una cita literal (documento, fecha y página), y se abstiene cuando la respuesta no está en el corpus.
 
@@ -54,3 +54,5 @@ Una vez terminado el sistema, usamos Claude Code como auditor independiente sobr
 1. Descargar el repositorio y subirlo a «Mi unidad» de Google Drive dentro de una carpeta llamada `grupo16_caso_3`. Basta con las carpetas `rag/` y `evaluacion/`.
 2. Abrir `rag/01_rag.ipynb` en Google Colab con GPU T4 y pulsar **Entorno de ejecución → Ejecutar todas**. Sin GPU, el cuaderno reproduce las mismas cifras leyendo las respuestas guardadas en la caché.
 3. Para hacer una pregunta nueva, usar `preguntar('¿…?')` en la última celda.
+
+El enunciado del caso, que Claude Code leyó durante la auditoría (docs/enunciado.md), se ha retirado del repositorio público porque es material de la asignatura.
